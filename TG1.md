@@ -24,25 +24,25 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 
 **Modelo de caso de uso**
 
-1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
+# 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
 
 ![image](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/c2cc199d-0d96-4286-b3ca-0ec11e3894eb)
 
-2. Descrever os casos de uso de forma resumida;
+# 2. Descrever os casos de uso de forma resumida;
 
-Motorista / Passageiro:
+## Motorista / Passageiro:
 
-Selecionar estacionamento - motorista seleciona o estacionamento que deseja verificar as vagas, de acordo com a localização previamente compartilhada com o app.
-Reservar vaga - Motorista analisa quais vagas estão livres (como um sistema de ingressos de cinema), clica onde deseja estacionar e então reserva a vaga.
-Classificar vaga como indisponível - caso a vaga que o motorista deseja estacionar esteja com algum problema, seja ele de manutenção, ou de ocupação da vaga, o usuário marca a vaga no aplicativo como indisponível. 
+**Selecionar estacionamento** - motorista seleciona o estacionamento que deseja verificar as vagas, de acordo com a localização previamente compartilhada com o app.
+**Reservar vaga** - Motorista analisa quais vagas estão livres (como um sistema de ingressos de cinema), clica onde deseja estacionar e então reserva a vaga.
+**Classificar vaga como indisponível** - caso a vaga que o motorista deseja estacionar esteja com algum problema, seja ele de manutenção, ou de ocupação da vaga, o usuário marca a vaga no aplicativo como indisponível. 
 
-Gerente: 
-Habilitar vagas - Se vagas estiverem previamente classificadas como indisponíveis ou criarem mais vagas para o estacionamento, o gerente pode as habilitar.
-Desabilitar vagas - caso vagas estiverem entrando para manutenção ou ocorra qualquer outro problema, o gerente pode desabilitá-las. 
+## Gerente: 
+**Habilitar vagas** - Se vagas estiverem previamente classificadas como indisponíveis ou criarem mais vagas para o estacionamento, o gerente pode as habilitar.
+**Desabilitar vagas** - caso vagas estiverem entrando para manutenção ou ocorra qualquer outro problema, o gerente pode desabilitá-las. 
 
-Administrador: 
-Analisar quantidade de carros no dia - caso queira ver a quantidade de carros que estacionaram durante o dia, pode gerar um relatório resumido por hora de carros que estacionaram lá, calculados pelos sensores presentes sobre as vagas.
-Analisar vagas mais disputadas - gerar relatórios de vagas que mais estacionaram carros
+## Administrador: 
+**Analisar quantidade de carros no dia** - caso queira ver a quantidade de carros que estacionaram durante o dia, pode gerar um relatório resumido por hora de carros que estacionaram lá, calculados pelos sensores presentes sobre as vagas.
+**Analisar vagas mais disputadas** - gerar relatórios de vagas que mais estacionaram carros
 
 
 
