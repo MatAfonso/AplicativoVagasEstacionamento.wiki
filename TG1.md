@@ -48,9 +48,7 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 
 ## 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
 
-![image](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/a84613a5-2a22-44c4-8215-d5b1b6ed65c2)
-
-
+![UseCaseDiagram1](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/3e4889bd-6114-47b9-8692-003308fa3596)
 
 
 
