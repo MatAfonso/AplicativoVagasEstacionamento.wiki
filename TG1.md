@@ -45,7 +45,9 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 **Analisar vagas mais disputadas** - gerar relatórios de vagas que mais estacionaram carros
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
-<img width="374" alt="Captura de Tela 2023-08-28 às 11 54 31" src="https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/d542343d-70c1-4e17-87aa-e2568da4a703">
+
+<img width="376" alt="Captura de Tela 2023-08-28 às 11 55 58" src="https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/a22a632c-bfa5-4843-979d-deef68d71a5e">
+
 <img width="374" alt="Captura de Tela 2023-08-28 às 11 54 45" src="https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/74f36875-0f1a-4e3d-9d54-2b29236fd611">
 
 
