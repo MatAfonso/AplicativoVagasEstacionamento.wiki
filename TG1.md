@@ -34,7 +34,7 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 
 **Selecionar estacionamento** - motorista seleciona o estacionamento que deseja verificar as vagas, de acordo com a localização previamente compartilhada com o app.
 **Reservar vaga** - Motorista analisa quais vagas estão livres (como um sistema de ingressos de cinema), clica onde deseja estacionar e então reserva a vaga.
-**Classificar vaga como indisponível** - caso a vaga que o motorista deseja estacionar esteja com algum problema, seja ele de manutenção, ou de ocupação da vaga, o usuário marca a vaga no aplicativo como indisponível. 
+**Classificar vaga como indisponível** - caso a vaga que o motorista deseja estacionar esteja com algum problema e não esteja desabilitada, o usuário marca a vaga no aplicativo como indisponível podendo ou não indicar o motivo.
 
 ### Gerente: 
 **Habilitar vagas** - Se vagas estiverem previamente classificadas como indisponíveis ou criarem mais vagas para o estacionamento, o gerente pode as habilitar.
