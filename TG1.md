@@ -44,9 +44,9 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 **Analisar quantidade de carros no dia** - caso queira ver a quantidade de carros que estacionaram durante o dia, pode gerar um relatório resumido por hora de carros que estacionaram lá, calculados pelos sensores presentes sobre as vagas.
 **Analisar vagas mais disputadas** - gerar relatórios de vagas que mais estacionaram carros
 
-## 3. Façam essa atividade utilizando a ferramenta Figma;
+## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa
 
-## 4. Na Wiki do projeto apresentem imagens das telas e descrevam quais seus principais elementos e os seus objetivos. Vocês podem enviar o link interativo do protótipo.
+## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
 ![UseCaseDiagram1](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/3e4889bd-6114-47b9-8692-003308fa3596)
 
