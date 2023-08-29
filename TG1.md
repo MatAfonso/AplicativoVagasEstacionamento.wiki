@@ -54,8 +54,7 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
-![UseCaseDiagram1](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/3e4889bd-6114-47b9-8692-003308fa3596)
-
+![UseCaseDiagram1](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/768cffdd-29ce-4a25-8b22-d7c873df3b34)
 
 
 
