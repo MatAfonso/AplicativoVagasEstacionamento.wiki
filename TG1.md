@@ -41,14 +41,14 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 **Desabilitar vagas** - Dentro da tela de gerente o usuário gerente seleciona a vaga que deseja desabilitar, seleciona a opção para desabilitar a vaga, o sistema pergunta qual o motivo pela seleção e o gerente então indica por meio do teclado. 
 
 ### Administrador: 
-**Analisar quantidade de carros no dia** - O usuário administrador seleciona na tela da administração relatório de carros, o sistema então aponta se o usuário deseja filtrar por mês, dia ou hora, após isso, o sistema gera um relatório da quantidade de carros passados, de acordo com a leitura dos sensores presentes nas vagas.
+**Analisar quantidade de carros** - O usuário administrador seleciona na tela da administração relatório de carros, o sistema então aponta se o usuário deseja filtrar por mês, dia ou hora, após isso, o sistema gera um relatório da quantidade de carros passados, de acordo com a leitura dos sensores presentes nas vagas.
 **Analisar vagas mais disputadas** - Dentro da tela da administração, o usuário administrador seleciona a opção de relatório de vagas, o sistema aponta um filtro de mês, dia ou hora, e após a resposta do usuário, gera um relatório por desenho de vagas e número das vagas mais disputadas naquele período de tempo.
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-<img width="376" alt="Captura de Tela 2023-08-28 às 11 55 58" src="https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/a22a632c-bfa5-4843-979d-deef68d71a5e">
+![image](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/7bcf307e-b7e4-428e-8cdf-8d9ea350649d)
 
-<img width="374" alt="Captura de Tela 2023-08-28 às 11 54 45" src="https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/74f36875-0f1a-4e3d-9d54-2b29236fd611">
+![image](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/2c495746-9a3e-4b88-9f55-cbefe3429517)
 
 
 
