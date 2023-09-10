@@ -32,17 +32,17 @@ Atualização em tempo real, fácil navegação e leitura correta dos dados.
 
 ### Motorista / Passageiro:
 
-**Selecionar estacionamento** - motorista seleciona o estacionamento que deseja verificar as vagas, de acordo com a localização previamente compartilhada com o app.
-**Reservar vaga** - Motorista analisa quais vagas estão livres (como um sistema de ingressos de cinema), clica onde deseja estacionar e então reserva a vaga.
-**Classificar vaga como indisponível** - caso a vaga que o motorista deseja estacionar esteja com algum problema e não esteja desabilitada, o usuário marca a vaga no aplicativo como indisponível podendo ou não indicar o motivo.
+**Selecionar estacionamento** - Motorista chega ao estacionamento que deseja estacionar, acessa o aplicativo que mostra estacionamentos próximos a ele, de acordo com a localização previamente compartilhada, e seleciona o local onde está.
+**Reservar vaga** - Sistema apresenta as vagas que estão livres no estacionamento em que está localizado, o usuário seleciona a vaga que mais o interessar, filtrando por descoberta, coberta ou preferencial e então faz a reserva da vaga desejada.
+**Classificar vaga como indisponível** - Usuário chega a vaga previamente selecionada mas a vaga está com algum problema, ele então clica na vaga dentro do aplicativo, abrindo a tela de detalhes, onde ele seleciona para classificar a vaga como indisponível, a desabilitando.
 
 ### Gerente: 
-**Habilitar vagas** - Se vagas estiverem previamente classificadas como indisponíveis ou criarem mais vagas para o estacionamento, o gerente pode as habilitar.
-**Desabilitar vagas** - caso vagas estiverem entrando para manutenção ou ocorra qualquer outro problema, o gerente pode desabilitá-las. 
+**Habilitar vagas** - Dentro da tela de gerente, o usuário gerente pode habilitar novamente vagas que antes estavam desabilitas, selecionando a vaga desejada e selecionando a opção ativar vaga.
+**Desabilitar vagas** - Dentro da tela de gerente o usuário gerente seleciona a vaga que deseja desabilitar, seleciona a opção para desabilitar a vaga, o sistema pergunta qual o motivo pela seleção e o gerente então indica por meio do teclado. 
 
 ### Administrador: 
-**Analisar quantidade de carros no dia** - caso queira ver a quantidade de carros que estacionaram durante o dia, pode gerar um relatório resumido por hora de carros que estacionaram lá, calculados pelos sensores presentes sobre as vagas.
-**Analisar vagas mais disputadas** - gerar relatórios de vagas que mais estacionaram carros
+**Analisar quantidade de carros no dia** - O usuário administrador seleciona na tela da administração relatório de carros, o sistema então aponta se o usuário deseja filtrar por mês, dia ou hora, após isso, o sistema gera um relatório da quantidade de carros passados, de acordo com a leitura dos sensores presentes nas vagas.
+**Analisar vagas mais disputadas** - Dentro da tela da administração, o usuário administrador seleciona a opção de relatório de vagas, o sistema aponta um filtro de mês, dia ou hora, e após a resposta do usuário, gera um relatório por desenho de vagas e número das vagas mais disputadas naquele período de tempo.
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
