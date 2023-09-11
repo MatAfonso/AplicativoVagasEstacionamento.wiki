@@ -2,7 +2,7 @@
 
 ![Main](https://github.com/MatAfonso/AplicativoVagasEstacionamento/assets/84944531/f8bd0181-5587-4b4a-8d68-7c9bbf62ec6a)
 
-Modelado a partir dos modelos de caso de uso do aplicativo e auxílio de padrões de análise de compras de ingressos de cinema (Classes cliente, veículo e vaga)
+Modelado a partir dos modelos de caso de uso do aplicativo (reservar vaga, classificar vaga como indisponível, habilitar/ desabilitar vagas) e auxílio de padrões de análise de compras de ingressos de cinema (Classes cliente, veículo e vaga)
 
 # Prototipação
 
